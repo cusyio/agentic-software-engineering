@@ -63,6 +63,12 @@ that sandboxes must not only be secure, but also fast, reliable and
 user-friendly. Modern solutions are evaluated on the basis of their :abbr:`SDKs
 (Software Development Kits)`, their execution speed and their integrability.
 
+.. seealso::
+   * Simon Willison: `External sandboxes for coding agents
+     <https://blog.primeradiant.com/external-sandboxes-for-coding-agents/>`_
+   * `External Sandbox protocol
+     <https://github.com/prime-radiant-inc/external-sandbox/blob/main/PROTOCOL.md>`_
+
 .. toctree::
    :hidden:
    :titlesonly:
