@@ -12,7 +12,6 @@
 import os
 import re
 
-
 # Set canonical URL for the sitemap
 html_baseurl = "https://python4data.science/en/latest/"
 
@@ -44,6 +43,7 @@ extensions = [
     "sphinx.ext.todo",
     "sphinx_copybutton",
     "sphinx_inline_tabs",
+    "sphinx_llm.txt",
     "sphinx_sitemap",
     "sphinxcontrib.cairosvgconverter",
     "sphinxcontrib.mermaid",
@@ -178,3 +178,12 @@ sitemap_excludes = [
     "genindex.html",
 ]
 sitemap_show_lastmod = True
+
+
+# -- Options for llms output -------------------------------------------------
+
+llms_txt_full_build = True
+# Write one Markdown copy per page (page.md) instead of two.
+llms_txt_suffix_mode = "replace"
+# Links are relative without a canonical URL, so local builds work too.
+markdown_http_base = html_baseurl
